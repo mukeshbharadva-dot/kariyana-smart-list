@@ -36,7 +36,7 @@ jobs:
           STATUS=$?
           echo "$OUT"
           if [ $STATUS -ne 0 ]; then
-            echo "$OUT" | head -n 40 | while IFS= read -r line; do
+            echo "$OUT" | grep -E "error|warning" | head -n 8 | while IFS= read -r line; do
               [ -n "$line" ] && echo "::error::$line"
             done
           fi
@@ -49,7 +49,7 @@ jobs:
           STATUS=$?
           echo "$OUT"
           if [ $STATUS -ne 0 ]; then
-            echo "$OUT" | tail -n 40 | while IFS= read -r line; do
+            echo "$OUT" | grep -E "EXCEPTION|Expected:|Actual:|Error|failed|timed out" | head -n 8 | while IFS= read -r line; do
               [ -n "$line" ] && echo "::error::$line"
             done
           fi
@@ -62,7 +62,7 @@ jobs:
           STATUS=$?
           echo "$OUT"
           if [ $STATUS -ne 0 ]; then
-            echo "$OUT" | tail -n 40 | while IFS= read -r line; do
+            echo "$OUT" | grep -iE "error|exception|failure|failed|what went wrong" | head -n 8 | while IFS= read -r line; do
               [ -n "$line" ] && echo "::error::$line"
             done
           fi
@@ -98,7 +98,7 @@ jobs:
           STATUS=$?
           echo "$OUT"
           if [ $STATUS -ne 0 ]; then
-            echo "$OUT" | tail -n 40 | while IFS= read -r line; do
+            echo "$OUT" | grep -iE "error|exception|failure|failed" | head -n 8 | while IFS= read -r line; do
               [ -n "$line" ] && echo "::error::$line"
             done
           fi
