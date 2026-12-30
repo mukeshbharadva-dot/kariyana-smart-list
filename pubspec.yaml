@@ -1,0 +1,31 @@
+name: kariyana_smart_list
+description: "Kariyana Smart List (કરિયાણા સ્માર્ટ લિસ્ટ) — 100% offline Gujarati-first smart grocery checklist, unit-price comparator, and home pantry manager."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  flutter_riverpod: ^2.6.1
+  sqflite: ^2.4.1
+  path: ^1.9.1
+  shared_preferences: ^2.3.3
+  share_plus: ^10.1.4
+  speech_to_text: ^7.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  sqflite_common_ffi: ^2.3.4
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/icon/
