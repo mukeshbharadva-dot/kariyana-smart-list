@@ -2,17 +2,17 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:share_plus/share_plus.dart';
 
-import '../../../core/l10n/app_strings.dart';
-import '../../../domain/models/grocery_category.dart';
-import '../../../domain/models/shopping_item.dart';
-import '../../../domain/services/whatsapp_share_formatter.dart';
-import '../../../providers/app_providers.dart';
-import '../../../providers/shopping_list_provider.dart';
-import 'budget_summary_bar.dart';
-import 'category_filter_bar.dart';
-import 'edit_shopping_item_sheet.dart';
-import 'quick_add_bar.dart';
-import 'shopping_item_card.dart';
+import '../../core/l10n/app_strings.dart';
+import '../../domain/models/grocery_category.dart';
+import '../../domain/models/shopping_item.dart';
+import '../../domain/services/whatsapp_share_formatter.dart';
+import '../../providers/app_providers.dart';
+import '../../providers/shopping_list_provider.dart';
+import 'widgets/budget_summary_bar.dart';
+import 'widgets/category_filter_bar.dart';
+import 'widgets/edit_shopping_item_sheet.dart';
+import 'widgets/quick_add_bar.dart';
+import 'widgets/shopping_item_card.dart';
 
 class ShoppingListScreen extends ConsumerStatefulWidget {
   const ShoppingListScreen({super.key});

@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
-import '../../../domain/models/price_comparison.dart';
-import '../../../providers/app_providers.dart';
-import '../../../providers/comparator_provider.dart';
-import 'comparison_result_banner.dart';
-import 'pack_input_card.dart';
+import '../../domain/models/price_comparison.dart';
+import '../../providers/app_providers.dart';
+import '../../providers/comparator_provider.dart';
+import 'widgets/comparison_result_banner.dart';
+import 'widgets/pack_input_card.dart';
 
 class ComparatorScreen extends ConsumerWidget {
   const ComparatorScreen({super.key});

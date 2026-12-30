@@ -1,13 +1,13 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
-import '../../../domain/models/grocery_category.dart';
-import '../../../domain/models/pantry_item.dart';
-import '../../../providers/app_providers.dart';
-import '../../../providers/pantry_provider.dart';
+import '../../domain/models/grocery_category.dart';
+import '../../domain/models/pantry_item.dart';
+import '../../providers/app_providers.dart';
+import '../../providers/pantry_provider.dart';
 import '../shopping_list/widgets/category_filter_bar.dart';
-import 'pantry_item_editor_sheet.dart';
-import 'pantry_item_tile.dart';
+import 'widgets/pantry_item_editor_sheet.dart';
+import 'widgets/pantry_item_tile.dart';
 
 class PantryScreen extends ConsumerStatefulWidget {
   const PantryScreen({super.key});
